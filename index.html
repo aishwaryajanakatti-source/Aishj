@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreetUU - Greeting App</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <main class="card">
+        <label for="name-input">Enter Your Name</label>
+        <input
+          id="name-input"
+          type="text"
+          placeholder="Type your name here"
+          autocomplete="off"
+          aria-label="Your name"
+        />
+        <button type="button" id="greet-btn">Greet</button>
+        <output id="greeting-output" class="greeting-output" aria-live="polite"></output>
+      </main>
+      <div id="animation-container" class="animation-container" aria-hidden="true"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
